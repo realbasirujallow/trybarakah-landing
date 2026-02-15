@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barakah - Islamic Finance Made Simple</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, #0D5E3A 0%, #1A2332 100%);
+            color: white;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        .container {
+            max-width: 600px;
+            text-align: center;
+        }
+        h1 {
+            font-size: 4em;
+            margin-bottom: 0.2em;
+            color: #D4AF37;
+        }
+        .tagline {
+            font-size: 1.8em;
+            margin-bottom: 1.5em;
+            opacity: 0.95;
+        }
+        .description {
+            font-size: 1.2em;
+            line-height: 1.8;
+            margin-bottom: 2.5em;
+            opacity: 0.9;
+        }
+        .cta-form {
+            display: flex;
+            gap: 10px;
+            max-width: 500px;
+            margin: 0 auto 2em;
+        }
+        input {
+            flex: 1;
+            padding: 1em;
+            font-size: 1em;
+            border: 2px solid #D4AF37;
+            border-radius: 8px;
+            background: rgba(255,255,255,0.1);
+            color: white;
+        }
+        input::placeholder { color: rgba(255,255,255,0.6); }
+        button {
+            padding: 1em 2em;
+            background: #D4AF37;
+            color: #1A2332;
+            border: none;
+            border-radius: 8px;
+            font-size: 1em;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        button:hover { background: #F5E6D3; }
+        .status {
+            margin-top: 1em;
+            font-size: 0.9em;
+            opacity: 0.8;
+        }
+        footer {
+            margin-top: 3em;
+            opacity: 0.7;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>✨ BARAKAH</h1>
+        <p class="tagline">Wealth with Blessing</p>
+        
+        <p class="description">
+            The complete Islamic finance platform for modern Muslims. 
+            Track your wealth, calculate zakat automatically, and grow your finances while staying true to your faith.
+        </p>
+
+        <form class="cta-form" onsubmit="handleSubmit(event)">
+            <input type="email" id="email" placeholder="Enter your email" required>
+            <button type="submit">Join Waitlist</button>
+        </form>
+        
+        <div class="status" id="status"></div>
+
+        <footer>
+            Launching Q2 2026 • Built by Muslims, for Muslims
+        </footer>
+    </div>
+
+    <script>
+        function handleSubmit(e) {
+            e.preventDefault();
+            const email = document.getElementById('email').value;
+            document.getElementById('status').textContent = `Thank you! We'll notify you at ${email} when we launch.`;
+            document.getElementById('email').value = '';
+        }
+    </script>
+</body>
+</html>
